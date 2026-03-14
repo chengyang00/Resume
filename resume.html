@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>杨城 (Yang Cheng) - 个人主页</title>
+    <style>
+        /* 极简学术风格 CSS */
+        body {
+            font-family: "Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            line-height: 1.6;
+            color: #333333;
+            background-color: #ffffff;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+            color: #111111;
+        }
+
+        h2 {
+            font-size: 1.4em;
+            color: #222222;
+            border-bottom: 1px solid #dddddd;
+            padding-bottom: 8px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            font-size: 1.1em;
+            margin-bottom: 5px;
+            color: #333333;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        a {
+            color: #0366d6;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-info {
+            font-size: 1em;
+            color: #666666;
+            margin-bottom: 30px;
+        }
+
+        .contact-info span {
+            margin-right: 20px;
+            display: inline-block;
+            margin-bottom: 5px;
+        }
+
+        /* 列表样式 */
+        ul {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            text-align: justify;
+        }
+
+        /* 经历与教育的条目布局 */
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .item-title {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #111111;
+        }
+
+        .item-date {
+            color: #666666;
+            font-size: 0.95em;
+            white-space: nowrap;
+        }
+
+        .item-subtitle {
+            font-style: italic;
+            color: #555555;
+            margin-bottom: 8px;
+        }
+
+        /* 论文列表样式 */
+        .pub-list {
+            list-style-type: decimal;
+            padding-left: 20px;
+        }
+        
+        .pub-list > li {
+            margin-bottom: 25px;
+        }
+        
+        .pub-title {
+            font-weight: bold;
+            color: #111;
+        }
+        
+        .pub-venue {
+            font-style: italic;
+        }
+
+        .pub-highlight {
+            color: #d73a49;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+
+        /* 头像与简介布局 */
+        .header-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+        .header-text {
+            flex: 1;
+        }
+        
+        @media (max-width: 650px) {
+            .header-container {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .item-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .item-date {
+                margin-top: 5px;
+                margin-bottom: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 头部信息 -->
+    <header class="header-container">
+        <div class="header-text">
+            <h1>杨城</h1>
+            <div class="contact-info">
+                <span>📧 <a href="mailto:chengyang@mail.ustc.edu.cn">chengyang@mail.ustc.edu.cn</a></span>
+                <span>📱 (+86) 173-9838-5169</span>
+            </div>
+            <p>
+                中国科学技术大学计算机应用技术专业博士研究生，研究方向为<strong>AI网络、分布式系统</strong>。具备扎实的 RDMA 网络、分布式训练及集合通信等技术背景，致力于优化大模型分布式训练系统的网络性能瓶颈。在校期间成绩优异，获得深交所奖学金和学业奖学金。具备较强的自驱力和团队协作能力，热衷于探索前沿技术并解决实际问题。
+            </p>
+        </div>
+    </header>
+
+    <!-- 教育背景 -->
+    <section>
+        <h2>教育背景</h2>
+        
+        <div style="margin-bottom: 20px;">
+            <div class="item-header">
+                <span class="item-title">中国科学技术大学</span>
+                <span class="item-date">2021.9 - 至今</span>
+            </div>
+            <div class="item-subtitle">计算机应用技术，博士研究生（在读） | 导师：赵阳明</div>
+            <ul>
+                <li>预计2026年6月毕业</li>
+                <li>获得深交所奖学金，学业奖学金</li>
+            </ul>
+        </div>
+
+        <div>
+            <div class="item-header">
+                <span class="item-title">中国科学技术大学</span>
+                <span class="item-date">2017.9 - 2021.6</span>
+            </div>
+            <div class="item-subtitle">计算机科学与技术，工学学士</div>
+            <ul>
+                <li>排名 42/253 (前20%)</li>
+                <li>获得陈林义奖学金</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 研究方向与技术能力 -->
+    <section>
+        <h2>研究方向与技术能力</h2>
+        <ul>
+            <li><strong>网络技术:</strong> RDMA, RoCE, 网络流量预测, 负载均衡</li>
+            <li><strong>分布式训练:</strong> 集合通信算法, 训练并行技术, 通信压缩技术</li>
+            <li><strong>编程语言:</strong> Python, C/C++, 熟悉 Linux 开发环境</li>
+            <li><strong>工具与框架:</strong> PyTorch, MPI, RDMA Verbs</li>
+        </ul>
+    </section>
+
+    <!-- 论文专利 -->
+    <section>
+        <h2>论文与专利</h2>
+        <ul class="pub-list">
+            <li>
+                <span class="pub-title">Towards Lightweight Traffic Forecasting in RDMA Networks: Design and Application</span><br>
+                <span class="pub-venue">IEEE INFOCOM</span>. <span class="pub-highlight">[CCF A类会议, 一作]</span>
+                <div style="margin-top: 8px; color: #555; font-size: 0.95em;">
+                    <strong>项目核心 (2023.9 - 2024.7): RDMA网络的轻量级流量预测</strong>
+                    <ul style="margin-bottom: 0;">
+                        <li>通过在 Verbs 层中透明扩展，实时采集内存与网卡信息，精确预测即将注入网络的流量，预测准确率达99.9%。</li>
+                        <li>基于流量估算设计负载均衡机制，针对大流动态路由，有效缓解网络拥塞，使大流完成时间降低28.9%。</li>
+                    </ul>
+                </div>
+            </li>
+            
+            <li>
+                <span class="pub-title">JointPS: Joint Parameter Server Placement and Flow Scheduling for Machine Learning Clusters</span><br>
+                <span class="pub-venue">IEEE Transactions on Computers (TC)</span>. <span class="pub-highlight">[CCF A类期刊, 学生一作]</span>
+                <div style="margin-top: 8px; color: #555; font-size: 0.95em;">
+                    <strong>项目核心 (2022.9 - 2023.7): 联合参数服务器部署与流量调度优化</strong>
+                    <ul style="margin-bottom: 0;">
+                        <li>基于优化模型，联合参数服务器部署与流量调度以最小化单次训练 epoch 完成时间，并通过动态模型拟合预测剩余训练轮次，从而精确估算作业的剩余完成时间。</li>
+                        <li>基于最短剩余时间优先 (MRTF) 策略调度分布式机器学习 (DML) 作业，最多可将平均完成时间缩短88%。</li>
+                        <li><strong>专利申请:</strong> 已提交专利申请：“一种基于通信优化的分布式训练方法、装置及设备”。</li>
+                    </ul>
+                </div>
+            </li>
+
+            <li>
+                <span class="pub-title">DFS: Joint data formatting and sparsification for efficient communication in Distributed Machine Learning</span><br>
+                <span class="pub-venue">Computer Networks (ComNet)</span>. <span class="pub-highlight">[CCF B类期刊, 一作]</span>
+                <div style="margin-top: 8px; color: #555; font-size: 0.95em;">
+                    <strong>项目核心 (2021.9 - 2022.7): 联合数据格式化和稀疏化的高效通信优化</strong>
+                    <ul style="margin-bottom: 0;">
+                        <li>在参数服务器框架下，工作节点首先通过梯度稀疏化生成尽可能多的全零梯度块，并以流式块级传输方式跳过该类块；同时，动态调整梯度块大小，综合考虑梯度上传与模型拉取的数据传输，最大化通信效率。</li>
+                        <li>相较于当前最优算法 (OmniReduce)，最多可减少87.17%的通信开销。</li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 实习经历 -->
+    <section>
+        <h2>实习经历</h2>
+        <div>
+            <div class="item-header">
+                <span class="item-title">阿里云</span>
+                <span class="item-date">2025.6 - 至今</span>
+            </div>
+            <div class="item-subtitle">基础平台研发工程师（实习）</div>
+            <ul>
+                <li>研究面向智算场景的应用层多径负载均衡技术，设计并实现基于软件实现的多路径RDMA。</li>
+                <li>优化 RDMA 多路径传输机制，涵盖多QP子流划分、网络路径选择、自适应负载均衡等关键模块。</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 项目经验 -->
+    <section>
+        <h2>项目经验</h2>
+        
+        <div style="margin-bottom: 25px;">
+            <div class="item-header">
+                <span class="item-title">广域 RDMA 智算网络关键算法和架构项目</span>
+                <span class="item-date">2024.8 - 2025.5</span>
+            </div>
+            <div class="item-subtitle">华为校企合作项目</div>
+            <ul>
+                <li>负责华为校企合作项目，研究网算联动的集合通信优化算法，充分利用网络带宽，提高跨域训练效率。</li>
+                <li>提出网络拓扑感知的 GPU 逻辑节点部署算法，优化逻辑 GPU 的编排，降低跨域与跨机架通信开销。</li>
+                <li>基于通信时间片划分的训练流调度方法，构建链路二分图并引入完美匹配机制，实现高并发调度。</li>
+            </ul>
+        </div>
+
+        <div>
+            <div class="item-header">
+                <span class="item-title">高性能算力网络优化技术研究</span>
+                <span class="item-date">2023.9 - 2024.7</span>
+            </div>
+            <div class="item-subtitle">云融校企合作项目</div>
+            <ul>
+                <li>负责云融校企合作项目，优化 RDMA 通信系统的性能，负责 RDMA 流量调度优化策略的设计与实现。</li>
+                <li>结合 RDMA 流量预测与动态路由技术，有效缓解网络拥塞，显著降低流完成时间，提高通信效率。</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer style="margin-top: 50px; text-align: center; color: #888; font-size: 0.9em; border-top: 1px solid #eee; padding-top: 20px;">
+        <p>Last updated: March 2026</p>
+    </footer>
+
+</body>
+</html>
